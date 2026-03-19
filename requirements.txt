@@ -1,0 +1,11 @@
+# MVP Business Intelligence Dashboard - Dependencies
+dash==2.18.1
+plotly==5.24.1
+pandas==2.2.3
+numpy==2.1.3
+openpyxl==3.1.5
+scikit-learn==1.5.2
+
+# Issue #1: Dashboard Ejecutivo
+# Issue #2: Análisis de Competencia  
+# Issue #3: Detección de Oportunidades (requiere scikit-learn)
