@@ -7,5 +7,5 @@ openpyxl==3.1.5
 scikit-learn==1.5.2
 
 # Issue #1: Dashboard Ejecutivo
-# Issue #2: Análisis de Competencia  
+# Issue #2: Análisis de Competencia
 # Issue #3: Detección de Oportunidades (requiere scikit-learn)
